@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Para que Google no indexe esta landing -->
+    <meta name="googlebot" content="noindex" />
+    <meta name="googlebot-news" content="nosnippet" />
+    <meta name="robots" content="noindex, nofollow" />
+    <!---->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKillTrack 360</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="header">
+        <div class="box-menu">
+            <nav>
+                <div class="logo">
+                    <img src="./img/logo.png" alt="logo" width="100%">
+                </div>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#" class="active">INICIO</a>
+                    <a href="#">SISTEMA</a>
+                    <a href="#">COMPONENTES</a>
+                    <a href="#">CONTACTO</a>
+                    <a href="#" class="login-btn">INICIAR SESIÓN</a>
+                </div>
+            </nav>
+        </div>
+        <div class="box-intro">
+            <h1>
+                SkillTrack 360
+            </h1>
+            <h2>
+                Sistema de Evaluación del Desempeño - Herramienta integral diseñada para valorar de manera objetiva y permanente el capital humano de su organización.
+            </h2>
+            <a href="#" class="comenzar">comenzar ahora</a>
+            <a href="#">conocer más</a>
+        </div>
+    </div>
+
+    <div class="box-main-info">
+        <div class="box-info">
+            <img src="./img/logo.png" alt="" width="100%">
+            <p>
+                <span>Presentamos el sistema de Evaluación del Desempeño</span>, como herramienta integral diseñada para valorar de manera objetiva y permanente del capital humano de su organización.
+            </p>
+            <p>
+                Esta solución permite una evaluación completa desde el nivel estratégico, proporcionando una visión 360° del desempeño organizacional y individual. Nuestro sistema integra metodologías avanzadas de evaluación que permiten a las organizaciones tomar decisiones informadas sobre el desarrollo del talento humano.
+            </p>
+            <p>
+                Una plataforma ágil, adaptable y basada en estándares actuales de gestión del talento, diseñada para pequeñas, medianas y grandes organizaciones que buscan la excelencia en la gestión de su capital humano.
+            </p>
+        </div>
+        <img src="./img/laptop.jpg" alt="laptop" width="100%" class="laptop">
+    </div>
+
+    <div class="box-main-componentes">
+        <h3>Componentes del sistema SkillTrack 360</h3>
+
+        <div class="card">            
+            <img src="./img/icon-1.png" alt="Icono" width="100%"/>
+            <h3>Cumplimiento de Objetivos</h3>
+            <h4>Alineados con los planes<br>de la empresa</h4>
+            <p>
+                Gestione y evalúe el cumplimiento de objetivos estratégicos con seguimiento continuo y métricas precisas que garantizan la alineación organizacional.
+            </p>
+        </div>
+        <div class="card">            
+            <img src="./img/icon-2.png" alt="Icono" width="100%"/>
+            <h3>Valoración de competencias</h3>
+            <h4>Adaptadas al perfil de cada puesto</h4>
+            <p>
+                Evaluación integral basada en competencias específicas del rol, garantizando una valoración objetiva y personalizada del desempeño individual.
+            </p>
+        </div>
+        <div class="card">            
+            <img src="./img/icon-3.png" alt="Icono" width="100%"/>
+            <h3>Analisis del potencial</h3>
+            <h4>Identificar proyección de desarrollo y movilidad interna</h4>
+            <p>
+                Determine el potencial de crecimiento de sus colaboradores mediante análisis avanzados que facilitan las decisiones de desarrollo profesional.
+            </p>
+        </div>
+        <div class="card">            
+            <img src="./img/icon-3.png" alt="Icono" width="100%"/>
+            <h3>Registro de incidentes críticos</h3>
+            <h4>Sustenta decisiones fundamentales</h4>
+            <p>
+                Documentación sistemática de eventos significativos que proporcionan información valiosa para la toma de decisiones estratégicas de gestión del talento.
+            </p>
+        </div>
+    </div>
+    <div class="box-main-contacto">
+        <h3>Contáctanos</h3>
+        <h4>¿Listo para transformar la gestión del talento en su organización? Contáctenos para una demostración personalizada de SkillTrack 360.</h4>
+        <form class="form-container">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" required>
+
+            <label for="email">Email Corporativo</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="mensaje">Cuéntanos sobre tu organización</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Número de empleados, industria, necesidades específicas..."></textarea>
+
+            <button type="submit" class="btn-submit">SOLICITAR DEMOSTRACIÓN</button>
+        </form>
+    </div>
+    <div class="footer">
+        <img src="./img/logo.png" alt="" width="100%">
+        <p>
+            Sistema de Evaluación del Desempeño Integral. Transformando la gestión del talento humano con tecnología avanzada y metodologías probadas.
+        </p>
+        <ul>
+            <li>
+                <a href="#">inicio</a>                
+            </li>
+            <li>
+                <a href="#">sistema</a>
+            </li>
+            <li>
+                <a href="#">componentes</a>
+            </li>
+            <li>
+                <a href="#">contacto</a>
+            </li>
+            <li>
+                <a href="#">acceso</a>
+            </li>
+        </ul>
+    </div>
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+    
+</body>
+</html>
